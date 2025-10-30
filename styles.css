@@ -129,3 +129,42 @@ body {
     grid-template-columns: repeat(3, 1fr); /* 3 columnas */
   }
 }
+
+/* --- 4. Estilos Página Catálogo (Nuevos) --- */
+
+.catalogo-header {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.search-bar input {
+  width: 70%;
+  max-width: 400px;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 5px 0 0 5px; /* Esquinas redondeadas a la izquierda */
+  font-size: 1rem;
+}
+
+.search-bar button {
+  padding: 0.8rem 1rem;
+  border: none;
+  background-color: #333;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 0 5px 5px 0; /* Esquinas redondeadas a la derecha */
+  font-size: 1rem;
+}
+
+/* Esta sección la usamos para darle un padding 
+  distinto a la grilla en la página de catálogo
+*/
+.catalogo-completo {
+  padding: 0 1rem 2rem 1rem; /* Padding 0 arriba, 1rem lados, 2rem abajo */
+}
