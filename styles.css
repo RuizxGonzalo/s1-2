@@ -1,0 +1,131 @@
+/* --- 1. Reseteo Básico y Estilos Globales --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* El Modelo de Caja que vimos */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* --- 2. Estilos Mobile-First (Base) --- */
+/* Usamos Flexbox para el header, permitiendo que los 
+   elementos se apilen verticalmente en móvil */
+.header {
+  display: flex;
+  flex-direction: column; /* Apilado en móvil */
+  align-items: center; /* Centrado */
+  padding: 1rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo-img {
+  width: 100px; /* Tamaño del logo */
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1rem; /* Espacio entre links */
+  margin: 1rem 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.carrito-container {
+  font-size: 1.2rem;
+}
+
+/* Hero Banner */
+.hero-banner {
+  background-color: #f4f4f4; /* Color de fondo simple */
+  /* (Más adelante podríamos poner una imagen de fondo) */
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero-btn {
+  display: inline-block;
+  background-color: #333;
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 1rem;
+}
+
+/* Productos Destacados */
+.destacados {
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+/* Grilla de Productos (Base Móvil: 1 columna) */
+.product-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem; /* Espacio entre tarjetas */
+  margin-top: 1.5rem;
+}
+
+/* Estilo de la tarjeta (placeholder) */
+.producto-tarjeta {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden; /* Para que la imagen no se salga */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.producto-tarjeta img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.producto-tarjeta h3 {
+  font-size: 1.2rem;
+  padding: 1rem;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: #333;
+  color: #fff;
+  margin-top: 2rem;
+}
+
+
+/* --- 3. Media Queries (Diseño Responsivo) --- */
+
+/* Estilos para Tablets (ej. 768px para arriba) */
+@media (min-width: 768px) {
+  
+  /* Header horizontal en pantallas grandes */
+  .header {
+    flex-direction: row; /* Horizontal */
+    justify-content: space-between; /* Espaciado */
+  }
+
+  .nav-links {
+    margin: 0;
+  }
+
+  /* Grilla de productos en 3 columnas */
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+  }
+}
