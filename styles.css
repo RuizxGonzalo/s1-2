@@ -217,3 +217,60 @@ body {
   font-weight: bold;
   color: green;
 }
+
+/* --- 6. Estilos Página Detalle de Producto (Nuevos) --- */
+
+.product-detail {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+/* Estos estilos se aplicarán a los elementos
+  que JS cree DENTRO de #product-detail-container 
+*/
+.detalle-layout {
+  display: flex;
+  flex-direction: column; /* Apilado en móvil (Mobile-First) */
+  gap: 2rem;
+}
+
+.detalle-imagen {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.detalle-info {
+  flex: 1; /* Ocupa el espacio restante */
+}
+
+.detalle-info h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.detalle-info .precio {
+  font-size: 2rem;
+  color: #333;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.detalle-info .descripcion {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+/* Usamos la clase .hero-btn que ya teníamos */
+.detalle-info .hero-btn {
+  width: 100%;
+  font-size: 1.2rem;
+}
+
+/* Media Query para pantallas más grandes */
+@media (min-width: 768px) {
+  .detalle-layout {
+    flex-direction: row; /* Lado a lado en escritorio */
+  }
+}
