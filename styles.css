@@ -168,3 +168,52 @@ body {
 .catalogo-completo {
   padding: 0 1rem 2rem 1rem; /* Padding 0 arriba, 1rem lados, 2rem abajo */
 }
+
+/* --- 5. Estilos Página Contacto (Nuevos) --- */
+
+.contact-section {
+  max-width: 600px; /* Ancho máximo del formulario */
+  margin: 2rem auto; /* Centrado */
+  padding: 1rem;
+  text-align: center;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column; /* Apila los campos */
+  gap: 1.5rem; /* Espacio entre campos */
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+/* Usamos la clase .hero-btn que ya teníamos */
+.contact-form .hero-btn {
+  width: 100%;
+}
+
+/* Estilo para el mensaje de éxito de JS */
+#mensaje-exito {
+  margin-top: 1.5rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: green;
+}
