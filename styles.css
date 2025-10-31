@@ -84,7 +84,7 @@ body {
   border: 1px solid #ddd;
   border-radius: 8px;
   overflow: hidden; /* Para que la imagen no se salga */
-  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
 .producto-tarjeta img {
@@ -107,12 +107,10 @@ body {
   margin-top: 2rem;
 }
 
-
 /* --- 3. Media Queries (Diseño Responsivo) --- */
 
 /* Estilos para Tablets (ej. 768px para arriba) */
 @media (min-width: 768px) {
-  
   /* Header horizontal en pantallas grandes */
   .header {
     flex-direction: row; /* Horizontal */
