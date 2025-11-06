@@ -1,51 +1,54 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <title>Catálogo - Mueblería Hermanos Jota</title>
-  
-  <link rel="stylesheet" href="/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo - Mueblería Hermanos Jota</title>
+
+    <link rel="stylesheet" href="/styles.css">
 </head>
+
 <body>
 
-  <header class="header">
-    <div class="logo-container">
-      <img src="images/logo.svg" alt="Logo Mueblería Hermanos Jota" class="logo-img">
-    </div>
-    <nav class="navbar">
-      <ul class="nav-links">
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="productos.html">Catálogo</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-      </ul>
-    </nav>
-    <div class="carrito-container">
-      🛒 <span id="carrito-contador">0</span>
-    </div>
-  </header>
-
-  <main>
-    <section class="catalogo-header">
-      <h1>Nuestro Catálogo</h1>
-      
-      <form class="search-bar">
-        <input type="search" placeholder="Buscar productos...">
-        <button type="submit">Buscar</button>
-      </form>
-    </section>
-
-    <section class="catalogo-completo">
-      <div id="todos-los-productos-container" class="product-grid">
+    <header class="header">
+        <div class="logo-container">
+            <img src="images/logo.svg" alt="Logo Mueblería Hermanos Jota" class="logo-img">
         </div>
-    </section>
-  </main>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Catálogo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="carrito-container">
+            🛒 <span id="carrito-contador">0</span>
+        </div>
+    </header>
 
-  <footer class="footer">
-    <p>&copy; 2025 Mueblería Hermanos Jota. Todos los derechos reservados.</p>
-  </footer>
+    <main>
+        <section class="catalogo-header">
+            <h1>Nuestro Catálogo</h1>
 
-  <script src="js/main.js" type="module"></script>
+            <form class="search-bar">
+                <input type="search" placeholder="Buscar productos...">
+                <button type="submit">Buscar</button>
+            </form>
+        </section>
+
+        <section class="catalogo-completo">
+            <div id="todos-los-productos-container" class="product-grid">
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Mueblería Hermanos Jota. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/main.js" type="module"></script>
 </body>
+
 </html>

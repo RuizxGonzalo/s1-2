@@ -1,65 +1,68 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <title>Contacto - Mueblería Hermanos Jota</title>
-  
-  <link rel="stylesheet" href="/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto - Mueblería Hermanos Jota</title>
+
+    <link rel="stylesheet" href="/styles.css">
 </head>
+
 <body>
 
-  <header class="header">
-    <div class="logo-container">
-      <img src="images/logo.svg" alt="Logo Mueblería Hermanos Jota" class="logo-img">
-    </div>
-    <nav class="navbar">
-      <ul class="nav-links">
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="productos.html">Catálogo</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-      </ul>
-    </nav>
-    <div class="carrito-container">
-      🛒 <span id="carrito-contador">0</span>
-    </div>
-  </header>
-
-  <main>
-    <section class="contact-section">
-      <h1>Contáctanos</h1>
-      <p>¿Tienes preguntas? Déjanos un mensaje.</p>
-
-      <form id="contact-form" class="contact-form">
-        
-        <div class="form-group">
-          <label for="nombre">Nombre:</label>
-          <input type="text" id="nombre" name="nombre" required>
+    <header class="header">
+        <div class="logo-container">
+            <img src="images/logo.svg" alt="Logo Mueblería Hermanos Jota" class="logo-img">
         </div>
-        
-        <div class="form-group">
-          <label for="email">Email:</label>
-          <input type="email" id="email" name="email" required>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Catálogo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="carrito-container">
+            🛒 <span id="carrito-contador">0</span>
         </div>
-        
-        <div class="form-group">
-          <label for="mensaje">Mensaje:</label>
-          <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
-        </div>
-        
-        <button type="submit" class="hero-btn">Enviar Mensaje</button>
-      </form>
-      
-      <div id="mensaje-exito"></div>
+    </header>
 
-    </section>
-  </main>
+    <main>
+        <section class="contact-section">
+            <h1>Contáctanos</h1>
+            <p>¿Tienes preguntas? Déjanos un mensaje.</p>
 
-  <footer class="footer">
-    <p>&copy; 2025 Mueblería Hermanos Jota. Todos los derechos reservados.</p>
-  </footer>
+            <form id="contact-form" class="contact-form">
 
-  <script src="js/main.js" type="module"></script>
+                <div class="form-group">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+                </div>
+
+                <button type="submit" class="hero-btn">Enviar Mensaje</button>
+            </form>
+
+            <div id="mensaje-exito"></div>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Mueblería Hermanos Jota. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/main.js" type="module"></script>
 </body>
+
 </html>
